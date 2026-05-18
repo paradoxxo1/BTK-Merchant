@@ -18,12 +18,6 @@
 </p>
 
 
----
-
-![MarketPilot AI Dashboard](./assets/dashboard-preview.png)
-
----
-
 ## 🚀 Overview
 
 Most AI tools can generate titles and descriptions.
