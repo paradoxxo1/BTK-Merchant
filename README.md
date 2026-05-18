@@ -4,16 +4,18 @@
 >
 > MarketPilot AI doesn't just generate product listings — it simulates real customers to determine whether a product is worth selling **before** you spend money on ads, inventory, and time.
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://github.com/user-attachments/assets/8f352ca9-5e0c-42ab-94b4-313703ec77a4" alt="Dashboard Preview 1" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="https://github.com/user-attachments/assets/c9141a5d-bb54-4dcc-b881-7fbb02985b24" alt="Dashboard Preview 2" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/c9141a5d-bb54-4dcc-b881-7fbb02985b24"
+    alt="Dashboard Preview 1"
+    width="49%"
+  />
+  <img
+    src="https://github.com/user-attachments/assets/8f352ca9-5e0c-42ab-94b4-313703ec77a4"
+    alt="Dashboard Preview 2"
+    width="49%"
+  />
+</p>
 
 
 ---
